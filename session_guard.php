@@ -1,5 +1,5 @@
 <?php
-const TIMEOUT = 10;
+const TIMEOUT = 900;
 date_default_timezone_set('Asia/Kuala_Lumpur');
 
 // A secure session cookie
